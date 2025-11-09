@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BrandScayle - Elite Web Development & AI Solutions Agency</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-orange': '#FF7A00',
+            'brand-orange-light': '#FF9E3F',
+            'brand-orange-dark': '#E66A00',
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-sm z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold" style="color: #FF7A00;">BrandScayle</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-6">
+                        <a href="#services" class="px-3 py-2 rounded-md text-sm font-medium hover-nav-link smooth-scroll">Services</a>
+                        <a href="#why-choose-us" class="px-3 py-2 rounded-md text-sm font-medium hover-nav-link smooth-scroll">Why Us</a>
+                        <a href="#results" class="px-3 py-2 rounded-md text-sm font-medium hover-nav-link smooth-scroll">Results</a>
+                        <a href="#pricing" class="px-3 py-2 rounded-md text-sm font-medium hover-nav-link smooth-scroll">Pricing</a>
+                        <a href="#contact" class="px-3 py-2 rounded-md text-sm font-medium hover-nav-link smooth-scroll">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 focus:outline-none" style="color: #FF7A00;">
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium mobile-nav-link smooth-scroll">Services</a>
+                <a href="#why-choose-us" class="block px-3 py-2 rounded-md text-base font-medium mobile-nav-link smooth-scroll">Why Us</a>
+                <a href="#results" class="block px-3 py-2 rounded-md text-base font-medium mobile-nav-link smooth-scroll">Results</a>
+                <a href="#pricing" class="block px-3 py-2 rounded-md text-base font-medium mobile-nav-link smooth-scroll">Pricing</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium mobile-nav-link smooth-scroll">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section pt-32 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="lg:flex items-center justify-between gap-12">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 fade-in-up">
+                    <div class="inline-block px-4 py-2 bg-red-50 rounded-full mb-6" style="border-left: 4px solid #FF7A00;">
+                        <span class="text-sm font-semibold" style="color: #FF7A00;">⚠️ You're Losing Revenue Every Day</span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-gray-900">
+                        Is Your <span style="color: #FF7A00;">Outdated Website</span> Driving Customers to Competitors?
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed">
+                        While you wait, your competitors are capturing your customers with fast, modern websites and AI-powered automation. Don't let another day pass transform your digital presence into a revenue-generating machine.
+                    </p>
+                    
+                    <!-- Social Proof -->
+                    <div class="flex items-center mb-8">
+                        <div class="flex -space-x-2 mr-4">
+                            <img class="inline-block h-12 w-12 rounded-full ring-2 ring-white" src="https://randomuser.me/api/portraits/women/12.jpg" alt="Client">
+                            <img class="inline-block h-12 w-12 rounded-full ring-2 ring-white" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+                            <img class="inline-block h-12 w-12 rounded-full ring-2 ring-white" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client">
+                        </div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700">Trusted by <strong style="color: #FF7A00;">247+ businesses</strong></p>
+                            <div class="flex items-center">
+                                <div class="flex">
+                                    <i class="fas fa-star" style="color: #FFB020;"></i>
+                                    <i class="fas fa-star" style="color: #FFB020;"></i>
+                                    <i class="fas fa-star" style="color: #FFB020;"></i>
+                                    <i class="fas fa-star" style="color: #FFB020;"></i>
+                                    <i class="fas fa-star" style="color: #FFB020;"></i>
+                                </div>
+                                <span class="text-sm text-gray-600 ml-2 font-semibold">4.9/5 (186 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#contact" class="btn-primary smooth-scroll text-center">
+                            Claim Your Spot Now
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#results" class="btn-secondary smooth-scroll text-center">
+                            View Our Results
+                        </a>
+                    </div>
+                    
+                    <p class="text-sm text-gray-500 mt-4">
+                        <i class="fas fa-info-circle mr-2" style="color: #FF7A00;"></i>
+                        Only 3 spots available this month. Don't miss your chance to get ahead.
+                    </p>
+                </div>
+                
+                <div class="lg:w-1/2 relative">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1415&q=80" alt="Modern Website & AI Solutions" class="rounded-xl shadow-2xl w-full floating-image">
+                        
+                        <!-- Overlay Stats Cards -->
+                        <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl stats-card-1">
+                            <div class="flex items-center">
+                                <div class="bg-gradient-to-br from-green-400 to-green-600 p-3 rounded-full mr-3">
+                                    <i class="fas fa-chart-line text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold" style="color: #10B981;">+47%</p>
+                                    <p class="text-xs text-gray-600">Revenue Growth</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute -top-6 -right-6 bg-white p-4 rounded-xl shadow-xl stats-card-2">
+                            <div class="flex items-center">
+                                <div class="bg-gradient-to-br" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%); padding: 12px; border-radius: 9999px; margin-right: 12px;">
+                                    <i class="fas fa-bolt text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-lg font-bold" style="color: #FF7A00;">3-4 Weeks</p>
+                                    <p class="text-xs text-gray-600">Fast Delivery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Points Section -->
+    <section id="pain-points" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">The Problems Killing Your Business Growth</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">These are the exact issues holding you back. We solve them all.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="pain-point-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up">
+                    <div class="flex items-start mb-4">
+                        <div class="bg-red-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-exclamation-triangle text-red-600 text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold mb-2 text-gray-900">Outdated Websites</h3>
+                            <p class="text-gray-600 text-sm">Your website is losing customers to competitors every day. Slow loading times and poor design drive visitors away before they even see your value.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pain-point-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="flex items-start mb-4">
+                        <div class="bg-red-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-exclamation-triangle text-red-600 text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold mb-2 text-gray-900">Low Conversions</h3>
+                            <p class="text-gray-600 text-sm">Visitors bounce because your site is slow and confusing. Poor user experience means you're missing out on 70% of potential customers.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pain-point-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="flex items-start mb-4">
+                        <div class="bg-red-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-exclamation-triangle text-red-600 text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold mb-2 text-gray-900">Wasted Hours</h3>
+                            <p class="text-gray-600 text-sm">You're spending 20+ hours weekly on tasks AI could automate. Manual processes eat your time and money that should go to growth.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pain-point-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="flex items-start mb-4">
+                        <div class="bg-red-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-exclamation-triangle text-red-600 text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold mb-2 text-gray-900">No Data Insights</h3>
+                            <p class="text-gray-600 text-sm">Flying blind without real-time data and analytics. You're making decisions based on guesswork instead of actual business intelligence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Our Elite Services</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">We don't just build websites—we create revenue-generating machines powered by cutting-edge technology.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Web Development Card -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-2 border-gray-100 hover:border-brand-orange transition-all duration-300 fade-in-up">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gradient-to-br p-4 rounded-xl mr-4" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                            <i class="fas fa-code text-white text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Web Development</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Transform your online presence with lightning-fast, conversion-optimized websites that turn visitors into customers.</p>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-3" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Responsive design (mobile-first approach)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-3" style="color: #10B981;"></i>
+                            <span class="text-gray-700">SEO optimization (rank higher, get found)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-3" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Fast loading speeds (under 2 seconds)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-3" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Conversion optimization (turn visitors into customers)</span>
+                        </li>
+                    </ul>
+                    <div class="pt-4 border-t border-gray-200">
+                        <p class="text-sm font-semibold" style="color: #FF7A00;">
+                            <i class="fas fa-arrow-right mr-2"></i>
+                            Average ROI: 340% in first 6 months
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- AI Development Card -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-2 border-gray-100 hover:border-brand-orange transition-all duration-300 fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gradient-to-br p-4 rounded-xl mr-4" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                            <i class="fas fa-brain text-white text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">AI Development</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Automate repetitive tasks, gain data-driven insights, and scale your business with custom AI solutions. Delivered in 3-4 weeks.</p>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-3" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Custom chatbots (24/7 customer support)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-3" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Intelligent email automation (reduce manual follow-ups)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-3" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Process automation (save 20+ hours weekly)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-3" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Data visualization tools (insights at a glance)</span>
+                        </li>
+                    </ul>
+                    <div class="pt-4 border-t border-gray-200">
+                        <p class="text-sm font-semibold" style="color: #FF7A00;">
+                            <i class="fas fa-arrow-right mr-2"></i>
+                            Reduce operational costs by 40% with AI automation
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Why Choose BrandScayle?</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">We're not just developers, we're your growth partners focused on delivering measurable results.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="why-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up">
+                    <div class="bg-gradient-to-br p-4 rounded-xl mb-4 inline-block" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Results-Driven Approach</h3>
+                    <p class="text-gray-600">We focus on ROI metrics, not just features. Every decision is made to drive your business forward with measurable outcomes.</p>
+                </div>
+                
+                <div class="why-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="bg-gradient-to-br p-4 rounded-xl mb-4 inline-block" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Expert Team</h3>
+                    <p class="text-gray-600">Our experienced developers and AI specialists have delivered 247+ successful projects. You're working with proven experts, not rookies.</p>
+                </div>
+                
+                <div class="why-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="bg-gradient-to-br p-4 rounded-xl mb-4 inline-block" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                        <i class="fas fa-rocket text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Future-Proof Solutions</h3>
+                    <p class="text-gray-600">Scalable solutions that grow with your business. Built with modern technology that won't become obsolete in 6 months.</p>
+                </div>
+                
+                <div class="why-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="bg-gradient-to-br p-4 rounded-xl mb-4 inline-block" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                        <i class="fas fa-headset text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Dedicated Support</h3>
+                    <p class="text-gray-600">Not just build and leave. We provide ongoing support to ensure your solutions continue delivering value long after launch.</p>
+                </div>
+                
+                <div class="why-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="bg-gradient-to-br p-4 rounded-xl mb-4 inline-block" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                        <i class="fas fa-database text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Data-Backed Decisions</h3>
+                    <p class="text-gray-600">Every optimization decision is based on real analytics and data, not guesswork. We measure everything that matters.</p>
+                </div>
+                
+                <div class="why-card bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.5s;">
+                    <div class="bg-gradient-to-br p-4 rounded-xl mb-4 inline-block" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                        <i class="fas fa-globe text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">Global Market Reach</h3>
+                    <p class="text-gray-600">Get your website live and the whole world becomes your marketplace. Expand beyond local boundaries and reach customers anywhere, anytime. Your business is no longer limited by geography.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Real Results from Real Clients</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">These aren't just numbers—they're transformed businesses.</p>
+            </div>
+            
+            <!-- Statistics Cards -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="stat-card bg-gradient-to-br p-6 rounded-xl shadow-lg text-white fade-in-up" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                    <div class="text-4xl font-bold mb-2 counter" data-target="47">0</div>
+                    <div class="text-2xl font-semibold mb-1">%</div>
+                    <p class="text-white opacity-90">Conversion Rate Increase</p>
+                </div>
+                
+                <div class="stat-card bg-gradient-to-br p-6 rounded-xl shadow-lg text-white fade-in-up" style="background: linear-gradient(135deg, #10B981 0%, #34D399 100%); animation-delay: 0.1s;">
+                    <div class="text-4xl font-bold mb-2 counter" data-target="63">0</div>
+                    <div class="text-2xl font-semibold mb-1">%</div>
+                    <p class="text-white opacity-90">Manual Processes Reduced</p>
+                </div>
+                
+                <div class="stat-card bg-gradient-to-br p-6 rounded-xl shadow-lg text-white fade-in-up" style="background: linear-gradient(135deg, #3B82F6 0%, #60A5FA 100%); animation-delay: 0.2s;">
+                    <div class="text-4xl font-bold mb-2 counter" data-target="2.1">0</div>
+                    <div class="text-2xl font-semibold mb-1">x</div>
+                    <p class="text-white opacity-90">Faster Loading Speed</p>
+                </div>
+                
+                <div class="stat-card bg-gradient-to-br p-6 rounded-xl shadow-lg text-white fade-in-up" style="background: linear-gradient(135deg, #8B5CF6 0%, #A78BFA 100%); animation-delay: 0.3s;">
+                    <div class="text-4xl font-bold mb-2 counter" data-target="82">0</div>
+                    <div class="text-2xl font-semibold mb-1">%</div>
+                    <p class="text-white opacity-90">Organic Traffic Growth</p>
+                </div>
+            </div>
+            
+            <!-- Testimonials -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 fade-in-up">
+                    <div class="flex items-center mb-6">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Sarah Chen" class="w-16 h-16 rounded-full mr-4 ring-4 ring-gray-100">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Sarah Chen</h4>
+                            <p class="text-sm text-gray-600">E-commerce Founder</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"BrandScayle transformed our online store completely. In just 3 months, we saw a 156% increase in online sales. The AI chatbot handles 80% of customer inquiries, freeing up our team to focus on growth."</p>
+                    <div class="pt-4 border-t border-gray-200">
+                        <p class="text-sm font-semibold" style="color: #FF7A00;">
+                            <i class="fas fa-chart-line mr-2"></i>
+                            156% sales increase in 3 months
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="flex items-center mb-6">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Rodriguez" class="w-16 h-16 rounded-full mr-4 ring-4 ring-gray-100">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Michael Rodriguez</h4>
+                            <p class="text-sm text-gray-600">SaaS CEO</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"The AI chatbot they built reduced our support tickets by 72%. Our website loads in under 1 second, and our conversion rate doubled. Best investment we've made this year."</p>
+                    <div class="pt-4 border-t border-gray-200">
+                        <p class="text-sm font-semibold" style="color: #FF7A00;">
+                            <i class="fas fa-headset mr-2"></i>
+                            72% reduction in support tickets
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="flex items-center mb-6">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Emily Johnson" class="w-16 h-16 rounded-full mr-4 ring-4 ring-gray-100">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Emily Johnson</h4>
+                            <p class="text-sm text-gray-600">Marketing Agency Owner</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                        <i class="fas fa-star" style="color: #FFB020;"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Their automation solutions cut our reporting time by 70%. What used to take 10 hours now takes 3 hours. We can serve 3x more clients with the same team. Game changer."</p>
+                    <div class="pt-4 border-t border-gray-200">
+                        <p class="text-sm font-semibold" style="color: #FF7A00;">
+                            <i class="fas fa-clock mr-2"></i>
+                            3x faster client reporting
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Choose Your Growth Package</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Invest in solutions that deliver measurable ROI. Limited spots available—don't wait.</p>
+                <div class="mt-4 inline-block px-4 py-2 bg-red-50 rounded-full" style="border-left: 4px solid #FF7A00;">
+                    <span class="text-sm font-semibold text-red-600">⚠️ Only 3 spots available this month</span>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                <!-- Web Essentials Package -->
+                <div class="price-card bg-white p-8 rounded-xl shadow-lg border-2 border-gray-200 hover:border-brand-orange transition-all duration-300 fade-in-up">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2 text-gray-900">Web Essentials</h3>
+                        <p class="text-gray-600">Perfect for businesses ready to establish a strong online presence</p>
+                    </div>
+                    <div class="mb-6">
+                        <span class="text-5xl font-bold text-gray-900">$2,499</span>
+                        <span class="text-gray-500 text-lg">/one-time</span>
+                    </div>
+                    <ul class="mb-8 space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">5-page responsive website</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">SEO optimization</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">3 revisions included</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">3-4 week delivery</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Basic support</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full btn-primary text-center smooth-scroll">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- AI Chatbot Development Package -->
+                <div class="price-card bg-white p-8 rounded-xl shadow-lg border-2 border-gray-200 hover:border-brand-orange transition-all duration-300 fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold mb-2 text-gray-900">AI Chatbot Development</h3>
+                        <p class="text-gray-600">Intelligent AI chatbot to automate customer support and boost efficiency</p>
+                    </div>
+                    <div class="mb-6">
+                        <span class="text-5xl font-bold text-gray-900">$4,500</span>
+                        <span class="text-gray-500 text-lg">/one-time</span>
+                    </div>
+                    <ul class="mb-8 space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Custom AI chatbot development</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">24/7 automated customer support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Integration with your website</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Training data setup</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">4-5 week delivery</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">3 revisions included</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full btn-primary text-center smooth-scroll">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Growth Accelerator Package -->
+                <div class="price-card bg-white p-8 rounded-xl shadow-xl border-2 relative transition-all duration-300 fade-in-up hover:shadow-2xl" style="border-color: #FF7A00; animation-delay: 0.2s;">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r px-4 py-2 rounded-full shadow-lg" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                        <span class="text-white text-sm font-bold">🔥 Most Popular</span>
+                    </div>
+                    <div class="absolute -top-4 -right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg animate-pulse">
+                        ⏳ Only 3 spots left
+                    </div>
+                    <div class="mb-6 mt-4">
+                        <h3 class="text-2xl font-bold mb-2 text-gray-900">Growth Accelerator</h3>
+                        <p class="text-gray-600">Complete solution for serious growth with AI-powered automation</p>
+                    </div>
+                    <div class="mb-6">
+                        <span class="text-5xl font-bold" style="color: #FF7A00;">$5,999</span>
+                        <span class="text-gray-500 text-lg">/one-time</span>
+                    </div>
+                    <ul class="mb-8 space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">8-10 page premium website</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">AI chatbot integration</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Advanced SEO + analytics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Unlimited revisions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">5-6 week delivery</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle mr-3 mt-1" style="color: #10B981;"></i>
+                            <span class="text-gray-700">Priority support</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full btn-primary text-center smooth-scroll" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                        Claim Your Spot Now
+                    </a>
+                    <p class="text-center text-sm text-gray-500 mt-4">
+                        <i class="fas fa-shield-alt mr-2" style="color: #FF7A00;"></i>
+                        100% satisfaction guarantee
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-gray-600 mb-4">Need a custom solution? Let's discuss your specific needs.</p>
+                <a href="#contact" class="inline-block btn-secondary smooth-scroll">Request Custom Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="lg:flex items-start gap-12">
+                <!-- Left Column -->
+                <div class="lg:w-1/2 mb-12 lg:mb-0 fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-900">Let's Transform Your Business</h2>
+                    <p class="text-lg text-gray-600 mb-8">Only a few spots left this month. Book your free strategy session now with zero obligation.</p>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start">
+                            <div class="bg-gradient-to-br p-3 rounded-full mr-4 flex-shrink-0" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-1 text-gray-900">Free Strategy Session</h4>
+                                <p class="text-gray-600">30-minute consultation to understand your needs and create a customized roadmap.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-gradient-to-br p-3 rounded-full mr-4 flex-shrink-0" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-1 text-gray-900">Customized Roadmap</h4>
+                                <p class="text-gray-600">Tailored solution designed specifically for your business goals and challenges.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-gradient-to-br p-3 rounded-full mr-4 flex-shrink-0" style="background: linear-gradient(135deg, #FF7A00 0%, #FF9E3F 100%);">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-1 text-gray-900">No Obligation</h4>
+                                <p class="text-gray-600">Risk-free inquiry. We'll provide value in the consultation even if you don't proceed.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-6 rounded-xl border-l-4" style="border-color: #FF7A00;">
+                        <p class="text-sm font-semibold text-gray-700 mb-2">
+                            <i class="fas fa-users mr-2" style="color: #FF7A00;"></i>
+                            Trusted by 247+ businesses
+                        </p>
+                        <p class="text-xs text-gray-600">Join successful companies that transformed their digital presence with BrandScayle.</p>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Form -->
+                <div class="lg:w-1/2 fade-in-up" style="animation-delay: 0.1s;">
+                    <form id="contact-form" class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                        <div id="form-success" class="hidden mb-6 p-4 bg-green-50 border border-green-200 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                                <p class="text-green-800 font-semibold">Thank you! We'll contact you within 2 hours.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Full Name <span class="text-red-500">*</span></label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange focus:ring-opacity-20 transition-all" placeholder="John Smith">
+                            <span class="error-message text-red-500 text-sm hidden"></span>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email Address <span class="text-red-500">*</span></label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange focus:ring-opacity-20 transition-all" placeholder="john@example.com">
+                            <span class="error-message text-red-500 text-sm hidden"></span>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="company" class="block text-gray-700 font-medium mb-2">Company Name</label>
+                            <input type="text" id="company" name="company" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange focus:ring-opacity-20 transition-all" placeholder="Your Company Inc.">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="service" class="block text-gray-700 font-medium mb-2">Service Interest <span class="text-red-500">*</span></label>
+                            <select id="service" name="service" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange focus:ring-opacity-20 transition-all">
+                                <option value="">Select a service</option>
+                                <option value="web-development">Web Development</option>
+                                <option value="ai-chatbot">AI Chatbot Development</option>
+                                <option value="ai-development">AI Development</option>
+                                <option value="growth-accelerator">Growth Accelerator (Web + AI)</option>
+                                <option value="not-sure">Not Sure</option>
+                            </select>
+                            <span class="error-message text-red-500 text-sm hidden"></span>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="goals" class="block text-gray-700 font-medium mb-2">Business Goals</label>
+                            <textarea id="goals" name="goals" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange focus:ring-opacity-20 transition-all resize-none" placeholder="Tell us about your business goals, challenges, and what you'd like to achieve..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full btn-primary">
+                            <span class="submit-text">Get Started Now</span>
+                            <span class="submit-loading hidden">
+                                <i class="fas fa-spinner fa-spin mr-2"></i>
+                                Sending...
+                            </span>
+                        </button>
+                        
+                        <p class="text-xs text-gray-500 text-center mt-4">
+                            <i class="fas fa-lock mr-1"></i>
+                            Your information is secure and will never be shared.
+                        </p>
+                    </form>
+                    
+                    <!-- WhatsApp Contact Option -->
+                    <div class="mt-6 p-4 bg-green-50 rounded-xl border-2 border-green-200 text-center">
+                        <p class="font-bold text-gray-900 mb-2">
+                            <i class="fab fa-whatsapp mr-2" style="color: #25D366; font-size: 1.2rem;"></i>
+                            Or Contact Us Directly via WhatsApp
+                        </p>
+                        <a href="https://wa.me/+447367557298" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition duration-300 mt-2">
+                            <i class="fab fa-whatsapp mr-2 text-xl"></i>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Frequently Asked Questions</h2>
+                <p class="text-lg text-gray-600">Everything you need to know about working with BrandScayle.</p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="faq-item bg-white p-6 rounded-xl shadow-md cursor-pointer">
+                    <div class="flex justify-between items-center" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-bold text-gray-900">What are your typical project timelines?</h3>
+                        <i class="fas fa-chevron-down text-brand-orange transition-transform duration-300 faq-chevron"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-gray-600 mt-4">For web development projects, we typically deliver in 3-4 weeks. AI solutions take 4-5 weeks depending on complexity. The Growth Accelerator package (web + AI) is delivered in 5-6 weeks. We prioritize quality and speed, so you can start seeing results quickly.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item bg-white p-6 rounded-xl shadow-md cursor-pointer">
+                    <div class="flex justify-between items-center" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-bold text-gray-900">Do you provide ongoing support after launch?</h3>
+                        <i class="fas fa-chevron-down text-brand-orange transition-transform duration-300 faq-chevron"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-gray-600 mt-4">Yes! All packages include basic support. The Growth Accelerator package comes with priority support. We also offer monthly maintenance and support packages to ensure your website and AI solutions continue performing optimally. We're your long-term growth partners, not just a one-time service.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item bg-white p-6 rounded-xl shadow-md cursor-pointer">
+                    <div class="flex justify-between items-center" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-bold text-gray-900">How are your AI solutions different from off-the-shelf tools?</h3>
+                        <i class="fas fa-chevron-down text-brand-orange transition-transform duration-300 faq-chevron"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-gray-600 mt-4">Our AI solutions are completely customized to your business needs. Unlike generic chatbots or automation tools, we build AI that understands your specific industry, processes, and customer interactions. This means higher accuracy, better results, and solutions that scale with your business. We integrate seamlessly with your existing systems and data.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item bg-white p-6 rounded-xl shadow-md cursor-pointer">
+                    <div class="flex justify-between items-center" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-bold text-gray-900">Can we make changes after the project is complete?</h3>
+                        <i class="fas fa-chevron-down text-brand-orange transition-transform duration-300 faq-chevron"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-gray-600 mt-4">Absolutely! The Web Essentials package includes 3 revisions. The Growth Accelerator includes unlimited revisions during the project. After launch, we offer change requests and updates through our support packages. We believe in building long-term relationships, so we're always here to help you adapt and grow.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item bg-white p-6 rounded-xl shadow-md cursor-pointer">
+                    <div class="flex justify-between items-center" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-bold text-gray-900">Do you work with international clients?</h3>
+                        <i class="fas fa-chevron-down text-brand-orange transition-transform duration-300 faq-chevron"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-gray-600 mt-4">Yes! We work with clients worldwide. All our work is done remotely, and we're experienced in collaborating across different time zones. We use modern communication tools and maintain regular check-ins to ensure smooth collaboration regardless of location. Payment can be made in USD or other major currencies.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item bg-white p-6 rounded-xl shadow-md cursor-pointer">
+                    <div class="flex justify-between items-center" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-bold text-gray-900">Do you offer monthly maintenance services?</h3>
+                        <i class="fas fa-chevron-down text-brand-orange transition-transform duration-300 faq-chevron"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p class="text-gray-600 mt-4">Yes! We offer comprehensive monthly maintenance services for just $999/month. This includes regular website updates, security monitoring, performance optimization, content updates, bug fixes, and priority support. This ensures your website and AI solutions stay up-to-date, secure, and performing at peak efficiency without you having to worry about technical maintenance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="md:flex justify-between items-start mb-8">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-2xl font-bold" style="color: #FF7A00;">BrandScayle</span>
+                    <p class="text-gray-400 mt-2 max-w-md">Elite web development and AI solutions that transform businesses and drive measurable growth.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="text-lg font-bold mb-4">Services</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#services" class="footer-link smooth-scroll">Web Development</a></li>
+                            <li><a href="#services" class="footer-link smooth-scroll">AI Development</a></li>
+                            <li><a href="#pricing" class="footer-link smooth-scroll">Pricing</a></li>
+                            <li><a href="#contact" class="footer-link smooth-scroll">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-lg font-bold mb-4">Company</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#why-choose-us" class="footer-link smooth-scroll">Why Choose Us</a></li>
+                            <li><a href="#results" class="footer-link smooth-scroll">Results</a></li>
+                            <li><a href="#faq" class="footer-link smooth-scroll">FAQ</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-lg font-bold mb-4">Contact</h4>
+                        <ul class="space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-envelope mr-2" style="color: #FF7A00;"></i>
+                                <a href="mailto:hello@brandscayle.com" class="footer-link">hello@brandscayle.com</a>
+                            </li>
+                        </ul>
+                        <div class="mt-4">
+                            <h5 class="text-sm font-semibold mb-2">Follow Us</h5>
+                            <div class="flex space-x-4">
+                                <a href="#" class="footer-link" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin text-xl"></i>
+                                </a>
+                                <a href="#" class="footer-link" aria-label="Twitter">
+                                    <i class="fab fa-twitter text-xl"></i>
+                                </a>
+                                <a href="#" class="footer-link" aria-label="Instagram">
+                                    <i class="fab fa-instagram text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 BrandScayle. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/15551234567" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition duration-300 z-50 hover:scale-110" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+</html>
